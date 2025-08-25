@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temazcal Casa Yolotl</title>
+    <!-- Carga de Tailwind CSS para un diseño responsivo y moderno -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F7F3F0; /* Fondo beige claro */
+            color: #4A4A4A; /* Texto gris oscuro */
+        }
+        .bg-terracotta {
+            background-color: #B08968; /* Terracota para destacar */
+        }
+        .text-terracotta {
+            color: #B08968;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- Sección de Cabecera (Header) -->
+    <header class="py-6 px-4 md:px-8 bg-white shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-3xl md:text-4xl font-bold tracking-wide text-terracotta">
+                Casa Yolotl
+            </h1>
+            <a href="https://tidycal.com/yolotl" target="_blank" class="bg-terracotta text-white py-2 px-5 rounded-full font-semibold shadow-md transition-transform transform hover:scale-105">
+                Reservar
+            </a>
+        </div>
+    </header>
+
+    <!-- Sección Principal (Hero) -->
+    <main class="container mx-auto px-4 py-8 md:py-16 flex-grow">
+        <section id="inicio" class="mb-12 md:mb-24">
+            <div class="bg-white rounded-3xl p-6 md:p-12 shadow-xl flex flex-col md:flex-row items-center space-y-6 md:space-y-0 md:space-x-12">
+                <div class="md:w-1/2">
+                    <img src="https://i.imgur.com/lGKwz2A.jpeg" alt="Imagen principal de Temazcal Casa Yolotl" class="w-full h-auto rounded-3xl shadow-md">
+                </div>
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 text-terracotta">
+                        Un Viaje al Interior
+                    </h2>
+                    <p class="text-lg md:text-xl leading-relaxed mb-6">
+                        Ubicados en el campo de Oaxaca, en Casa Yolotl te invitamos a reconectar contigo mismo y la naturaleza. Ofrecemos sesiones privadas de temazcal para parejas, familias y amigos, diseñadas para brindar una experiencia de bienestar única.
+                    </p>
+                    <p class="text-md md:text-lg italic text-gray-600">
+                        Cada experiencia es personalizada y se adapta a tus necesidades.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-12 md:my-24 border-t-2 border-dashed border-gray-300">
+
+        <!-- Sección de Servicios y Precios (ACTUALIZADA) -->
+        <section id="servicios" class="mb-12 md:mb-24">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-terracotta">
+                    Nuestros Servicios
+                </h2>
+                <p class="text-lg md:text-xl text-gray-600 mt-2">
+                    Elige la experiencia que más resuene contigo.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Tarjeta de Temazcal Ceremonial -->
+                <div class="bg-white rounded-3xl p-6 shadow-xl transition-transform transform hover:scale-105">
+                    <h3 class="text-3xl font-bold mb-4 text-center text-terracotta">Temazcal Ceremonial</h3>
+                    <p class="mb-4 text-md">
+                        Un ritual ancestral de purificación y sanación.
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 text-base mb-6">
+                        <li>Ritual para pedir permiso a los 4 rumbos</li>
+                        <li>Lectura de oráculo tolteca</li>
+                        <li>Acompañamiento físico, emocional y espiritual</li>
+                        <li>Uso de plantas medicinales, cantos y meditación</li>
+                        <li>Duración total: aprox. 2.5 horas</li>
+                    </ul>
+                    <div class="bg-gray-100 p-4 rounded-xl">
+                        <p class="font-semibold text-xl mb-2">Precios (por persona):</p>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li>2 a 3 personas: <span class="font-bold text-lg">$690 MXN c/u</span></li>
+                            <li>4 a 10 personas: <span class="font-bold text-lg">$390 MXN c/u</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Temazcal Relajante -->
+                <div class="bg-white rounded-3xl p-6 shadow-xl transition-transform transform hover:scale-105">
+                    <h3 class="text-3xl font-bold mb-4 text-center text-terracotta">Temazcal Relajante</h3>
+                    <p class="mb-4 text-md">
+                        Un baño de vapor con enfoque en la relajación y el descanso.
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 text-base mb-6">
+                        <li>Baño de vapor con aromaterapia</li>
+                        <li>Mascarilla natural de aloe o arcilla volcánica</li>
+                        <li>Sin ceremonia ni rituales, ideal para un descanso profundo</li>
+                        <li>Duración: a tu ritmo</li>
+                    </ul>
+                    <div class="bg-gray-100 p-4 rounded-xl">
+                        <p class="font-semibold text-xl mb-2">Precios (por persona):</p>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li>2 a 3 personas: <span class="font-bold text-lg">$390 MXN c/u</span></li>
+                            <li>4 a 10 personas: <span class="font-bold text-lg">$290 MXN c/u</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección de Adicionales -->
+            <div class="mt-12 text-center bg-white rounded-3xl p-6 shadow-xl">
+                <h3 class="text-3xl font-bold mb-4 text-terracotta">Incluye en ambos servicios</h3>
+                <ul class="list-disc list-inside text-lg mb-6">
+                    <li>Bebidas de cortesía: agua fresca o barra de té y café.</li>
+                </ul>
+                <h3 class="text-3xl font-bold mb-4 text-terracotta">Actividades Adicionales</h3>
+                <ul class="list-disc list-inside text-lg mb-6">
+                    <li>Puedes traer tus propios alimentos y bebidas.</li>
+                    <li>Uso de la **piscina con hidromasaje** (1-2 horas antes del temazcal).</li>
+                </ul>
+            </div>
+        </section>
+
+        <hr class="my-12 md:my-24 border-t-2 border-dashed border-gray-300">
+
+        <!-- Sección de Galería de Fotos -->
+        <section id="galeria" class="mb-12 md:mb-24">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-terracotta">
+                    Nuestra Galería
+                </h2>
+                <p class="text-lg md:text-xl text-gray-600 mt-2">
+                    Un vistazo a la tranquilidad de Casa Yolotl.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <img src="https://i.imgur.com/WnbkxEi.png" alt="Imagen 1 de la galería" class="w-full h-auto rounded-xl shadow-md transition-transform transform hover:scale-105">
+                <img src="https://i.imgur.com/iWo4xbF.jpeg" alt="Imagen 2 de la galería" class="w-full h-auto rounded-xl shadow-md transition-transform transform hover:scale-105">
+                <img src="https://i.imgur.com/VP4RmI7.jpeg" alt="Imagen 3 de la galería" class="w-full h-auto rounded-xl shadow-md transition-transform transform hover:scale-105">
+                <img src="https://i.imgur.com/ldUZPZt.png" alt="Imagen 4 de la galería" class="w-full h-auto rounded-xl shadow-md transition-transform transform hover:scale-105">
+                <img src="https://i.imgur.com/ChFvIR9.jpeg" alt="Imagen 5 de la galería" class="w-full h-auto rounded-xl shadow-md transition-transform transform hover:scale-105">
+                <img src="https://i.imgur.com/SnlOE6t.jpeg" alt="Imagen 6 de la galería" class="w-full h-auto rounded-xl shadow-md transition-transform transform hover:scale-105">
+            </div>
+        </section>
+
+        <hr class="my-12 md:my-24 border-t-2 border-dashed border-gray-300">
+
+        <!-- Sección de Video -->
+        <section id="video" class="mb-12 md:mb-24">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-terracotta">
+                    Explora el Espacio
+                </h2>
+                <p class="text-lg md:text-xl text-gray-600 mt-2">
+                    Un breve recorrido por las instalaciones de Casa Yolotl.
+                </p>
+            </div>
+            <div class="aspect-w-16 aspect-h-9 w-full md:w-3/4 mx-auto rounded-3xl overflow-hidden shadow-xl">
+                <!--
+                    Aquí se inserta el video de YouTube. He usado el código de inserción
+                    del video que me proporcionaste.
+                -->
+                <iframe class="w-full h-full" src="https://www.youtube.com/embed/9RsSSCnTbxk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <hr class="my-12 md:my-24 border-t-2 border-dashed border-gray-300">
+
+        <!-- Sección de Contacto -->
+        <section id="contacto" class="mb-12 md:mb-24">
+            <div class="text-center mb-8">
+                <h2 class="text-4xl md:text-5xl font-bold text-terracotta">
+                    Contáctanos
+                </h2>
+                <p class="text-lg md:text-xl text-gray-600 mt-2">
+                    Estamos listos para ayudarte a planear tu visita.
+                </p>
+            </div>
+            <div class="bg-white rounded-3xl p-6 md:p-12 shadow-xl grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <!-- Enlace a TidyCal y WhatsApp -->
+                <div class="space-y-6">
+                    <a href="https://tidycal.com/yolotl" target="_blank" class="block bg-terracotta text-white py-4 px-8 rounded-full font-bold text-lg text-center shadow-lg transition-transform transform hover:scale-105">
+                        Reservar una cita
+                    </a>
+                    <a href="https://wa.me/5219511267259?text=Hola%2C%20quisiera%20pedir%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20temazcal." target="_blank" class="block bg-green-500 text-white py-4 px-8 rounded-full font-bold text-lg text-center shadow-lg transition-transform transform hover:scale-105">
+                        Enviar mensaje por WhatsApp
+                    </a>
+                </div>
+
+                <!-- Información y Redes Sociales -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4 text-terracotta">Nuestra Información</h3>
+                    <ul class="space-y-2 text-lg">
+                        <li><strong class="font-bold">Dirección:</strong> Privada 7 de octubre s/n, casi esquina con calle de la vía en Ánimas Trujano, Oaxaca.</li>
+                        <li><strong class="font-bold">Teléfono/WhatsApp:</strong> 951 126 7259</li>
+                    </ul>
+                    <div class="mt-6">
+                        <h4 class="text-xl font-semibold mb-2 text-terracotta">Síguenos:</h4>
+                        <div class="flex space-x-4">
+                            <!-- Enlaces a redes sociales -->
+                            <a href="https://www.facebook.com/casa.yolotl.oax" target="_blank" class="text-4xl transition-transform transform hover:scale-110">
+                                <!-- Icono de Facebook -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                                  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.582-.001.001 3.6.001 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.414v5.625c3.823-.604 6.75-3.934 6.75-7.951"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.instagram.com/casa.yolotl.oax" target="_blank" class="text-4xl transition-transform transform hover:scale-110">
+                                <!-- Icono de Instagram -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+                                  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.916 3.916 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.92 3.92 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.298.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.012 1.589c-2.14 0-2.327.008-3.15.046-.78.035-1.204.166-1.486.275a2.207 2.207 0 0 0-.946.724s-.542.428-.724.946c-.109.282-.24.706-.275 1.486-.038.823-.046 1.01-.046 3.15s.008 2.327.046 3.15c.035.78.166 1.204.275 1.486a2.207 2.207 0 0 0 .724.946s.428.542.946.724c.282.109.706.24 1.486.275.823.038 1.01.046 3.15.046s2.327-.008 3.15-.046c.78-.035 1.204-.166 1.486-.275a2.207 2.207 0 0 0 .946-.724s.542-.428.724-.946c.109-.282.24-.706.275-1.486-.038-.823-.046-1.01-.046-3.15s-.008-2.327-.046-3.15c-.035-.78-.166-1.204-.275-1.486a2.207 2.207 0 0 0-.724-.946s-.428-.542-.946-.724c-.282-.109-.706-.24-1.486-.275-.823-.038-1.01-.046-3.15-.046zm-.012 3.141a4.265 4.265 0 1 0-.001 8.53.001.001 0 0 0 0-1.78.001.001 0 0 1 0-8.529.001.001 0 0 0 0 1.779z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de Página (Footer) -->
+    <footer class="bg-gray-800 text-white text-center py-6 px-4">
+        <p>&copy; 2024 Temazcal Casa Yolotl. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
